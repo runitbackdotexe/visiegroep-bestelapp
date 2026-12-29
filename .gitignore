@@ -1,7 +1,6 @@
-/vendor/
+vendor/
 node_modules/
-npm-debug.log
-yarn-error.log
+*.log
 
 # Laravel 4 specific
 bootstrap/compiled.php
@@ -15,17 +14,37 @@ public/hot
 public_html/storage
 public_html/hot
 
-storage/*.key
-.env
 Homestead.yaml
 Homestead.json
 /.vagrant
 .phpunit.result.cache
-/.phpunit.cache
+.phpunit.cache/
+.phpactor.json
 
 /public/build
 /storage/pail
-.env.backup
-.env.production
-.phpactor.json
+/web/public/build
+/web/public/hot
+/web/public/storage
+/web/storage/pail
+
+# Local settings and credentials
+.local/
+.env
+.env.*
+!.env.example
 auth.json
+.git-credentials
+.ssh/
+.bestelapp-keys/
+bestelapp_deploy
+bestelapp_deploy.pub
+*.key
+*.pem
+
+# Local data and coursework
+*.sql
+*.sql.gz
+*.sqlite*
+*.bundle
+assignment/
